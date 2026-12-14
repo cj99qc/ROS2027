@@ -6,7 +6,7 @@ slam_toolbox:
     # Frames
     map_frame: map
     odom_frame: odom
-    base_frame: base_link
+    base_frame: base_footprint
 
     # Sensor topic
     scan_topic: /scan
@@ -21,7 +21,7 @@ slam_toolbox:
 
     # Laser scan filtering
     max_laser_range: 15.0
-    minimum_laser_range: 0.12
+    min_laser_range: 0.12
     minimum_travel_distance: 0.10
     minimum_travel_heading: 0.10
 
@@ -35,5 +35,5 @@ slam_toolbox:
     ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
     ceres_preconditioner: SCHUR_JACOBI
     ceres_trust_strategy: LEVENBERG_MARQUARDT
-    ceres_dogleg_strategy: TRADITIONAL_DOGLEG
+    ceres_dogleg_type: TRADITIONAL_DOGLEG
     ceres_loss_function: None

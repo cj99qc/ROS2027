@@ -59,12 +59,12 @@
       <origin xyz="0 0 0.20" rpy="0 0 0"/>
       <mass value="10.0"/>
       <inertia
-        ixx="0.45"
+        ixx="0.219"
         ixy="0.0"
         ixz="0.0"
-        iyy="0.45"
+        iyy="0.435"
         iyz="0.0"
-        izz="0.45"/>
+        izz="0.600"/>
     </inertial>
 
   </link>
@@ -76,7 +76,7 @@
   </joint>
 
   <!-- Wheel macro -->
-  <xacro:macro name="wheel" params="name x y drive">
+  <xacro:macro name="wheel" params="name x y">
 
     <link name="${name}_link">
 
@@ -99,12 +99,12 @@
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <mass value="0.65"/>
         <inertia
-          ixx="0.003"
+          ixx="0.0016"
           ixy="0.0"
           ixz="0.0"
-          iyy="0.003"
+          iyy="0.0016"
           iyz="0.0"
-          izz="0.003"/>
+          izz="0.0029"/>
       </inertial>
 
     </link>
@@ -119,10 +119,10 @@
   </xacro:macro>
 
   <!-- Four wheels -->
-  <xacro:wheel name="front_left_wheel"  x="${wheel_x}"  y="${wheel_y}"  drive="true"/>
-  <xacro:wheel name="front_right_wheel" x="${wheel_x}"  y="-${wheel_y}" drive="true"/>
-  <xacro:wheel name="rear_left_wheel"   x="-${wheel_x}" y="${wheel_y}"  drive="false"/>
-  <xacro:wheel name="rear_right_wheel"  x="-${wheel_x}" y="-${wheel_y}" drive="false"/>
+  <xacro:wheel name="front_left_wheel"  x="${wheel_x}"  y="${wheel_y}"/>
+  <xacro:wheel name="front_right_wheel" x="${wheel_x}"  y="-${wheel_y}"/>
+  <xacro:wheel name="rear_left_wheel"   x="-${wheel_x}" y="${wheel_y}"/>
+  <xacro:wheel name="rear_right_wheel"  x="-${wheel_x}" y="-${wheel_y}"/>
 
   <!-- Top mounting platform -->
   <link name="top_platform_link">
@@ -144,7 +144,7 @@
 
     <inertial>
       <mass value="0.5"/>
-      <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/>
+      <inertia ixx="0.0043" ixy="0" ixz="0" iyy="0.0074" iyz="0" izz="0.0116"/>
     </inertial>
 
   </link>
@@ -175,7 +175,7 @@
 
     <inertial>
       <mass value="0.2"/>
-      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+      <inertia ixx="0.00073" ixy="0" ixz="0" iyy="0.00073" iyz="0" izz="0.00012"/>
     </inertial>
 
   </link>
@@ -206,7 +206,7 @@
 
     <inertial>
       <mass value="0.25"/>
-      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+      <inertia ixx="0.00051" ixy="0" ixz="0" iyy="0.00051" iyz="0" izz="0.00090"/>
     </inertial>
 
   </link>
@@ -237,7 +237,7 @@
 
     <inertial>
       <mass value="0.20"/>
-      <inertia ixx="0.002" ixy="0" ixz="0" iyy="0.002" iyz="0" izz="0.002"/>
+      <inertia ixx="0.00035" ixy="0" ixz="0" iyy="0.00027" iyz="0" izz="0.00041"/>
     </inertial>
 
   </link>
@@ -297,18 +297,16 @@
       <wheel_separation>0.53</wheel_separation>
       <wheel_diameter>0.19</wheel_diameter>
 
+      <!-- ROS 2 plugin: subscribes to cmd_vel and publishes odom by default. -->
       <max_wheel_torque>30</max_wheel_torque>
       <max_wheel_acceleration>10</max_wheel_acceleration>
-
-      <command_topic>cmd_vel</command_topic>
-      <odometry_topic>odom</odometry_topic>
 
       <publish_odom>true</publish_odom>
       <publish_odom_tf>true</publish_odom_tf>
       <publish_wheel_tf>true</publish_wheel_tf>
 
       <odometry_frame>odom</odometry_frame>
-      <robot_base_frame>base_link</robot_base_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
 
     </plugin>
 
@@ -387,9 +385,9 @@
           <namespace>/camera</namespace>
         </ros>
 
+        <!-- In ROS 2 the plugin publishes <camera_name>/image_raw and
+             <camera_name>/camera_info, i.e. /camera/rho_camera/... here. -->
         <camera_name>rho_camera</camera_name>
-        <image_topic_name>image_raw</image_topic_name>
-        <camera_info_topic_name>camera_info</camera_info_topic_name>
         <frame_name>camera_optical_frame</frame_name>
 
       </plugin>

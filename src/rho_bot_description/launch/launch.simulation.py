@@ -8,6 +8,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command
 
 from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
 
 
 def generate_launch_description():
@@ -34,10 +35,10 @@ def generate_launch_description():
         "gazebo.launch.py"
     )
 
-    robot_description = Command([
-        "xacro ",
-        urdf_file
-    ])
+    robot_description = ParameterValue(
+        Command(["xacro ", urdf_file]),
+        value_type=str
+    )
 
     gazebo = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(gazebo_launch_file),
@@ -63,19 +64,19 @@ def generate_launch_description():
     spawn_robot = Node(
         package="gazebo_ros",
         executable="spawn_entity.py",
-        name="spawn_amith_bot",
+        name="spawn_rho_bot",
         output="screen",
         arguments=[
             "-topic",
             "robot_description",
             "-entity",
-            "amith_bot",
+            "rho_bot",
             "-x",
             "0.0",
             "-y",
             "0.0",
             "-z",
-            "0.20"
+            "0.05"
         ]
     )
 
