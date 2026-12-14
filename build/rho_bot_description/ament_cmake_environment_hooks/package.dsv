@@ -1,0 +1,4 @@
+source;share/rho_bot_description/local_setup.bash
+source;share/rho_bot_description/local_setup.dsv
+source;share/rho_bot_description/local_setup.sh
+source;share/rho_bot_description/local_setup.zsh

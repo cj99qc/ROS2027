@@ -1,0 +1,24 @@
+-- Install configuration: ""
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/urdf
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/urdf/rho_bot.urdf
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/worlds
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/worlds/new_world.world
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/launch
+-- Installing: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/launch/launch.simulation.py
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/config
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/rviz
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/ament_index/resource_index/package_run_dependencies/rho_bot_description
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/ament_index/resource_index/parent_prefix_path/rho_bot_description
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/environment/ament_prefix_path.sh
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/environment/path.sh
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/environment/path.dsv
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/local_setup.bash
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/local_setup.sh
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/local_setup.zsh
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/local_setup.dsv
+-- Installing: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/package.dsv
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/ament_index/resource_index/packages/rho_bot_description
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/cmake/rho_bot_descriptionConfig.cmake
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/cmake/rho_bot_descriptionConfig-version.cmake
+-- Up-to-date: /home/amith/rho_bot/install/rho_bot_description/share/rho_bot_description/package.xml
